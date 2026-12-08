@@ -64,6 +64,19 @@ node server.js
 
 6. Open `frontend/index.html` in your browser.
 
+
+## Application Screenshots
+
+### Login Page
+![MediVault Login](screenshots/login-page.png)
+
+### Patient Dashboard
+![Patient Dashboard](screenshots/patient-dashboard.png)
+
+### Doctor Dashboard
+![Doctor Dashboard](screenshots/doctor-dashboard.png)
+
+
 ## Security Note
 
 The database, uploaded medical documents, and environment secrets are excluded from this public repository. This project is an educational demonstration and is not intended for storing real patient medical information.
