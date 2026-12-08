@@ -67,11 +67,14 @@ node server.js
 
 ## Application Screenshots
 
+
 ### Login Page
 ![MediVault Login](screenshots/login-page.png)
 
+
 ### Patient Dashboard
 ![Patient Dashboard](screenshots/patient-dashboard.png)
+
 
 ### Doctor Dashboard
 ![Doctor Dashboard](screenshots/doctor-dashboard.png)
