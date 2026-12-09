@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MediVault - Personal Medical Records Management System"
+    />
+    <title>MediVault | Secure Healthcare Management</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVIGATION ================= -->
+
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo">
+          <span class="logo-icon">
+            <i class="fas fa-heart-pulse"></i>
+          </span>
+          <span>Medi<span class="logo-highlight">Vault</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-buttons">
+          <button class="btn btn-outline" id="loginNavBtn">Login</button>
+          <button class="btn btn-primary" id="registerNavBtn">
+            Get Started
+          </button>
+        </div>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= HOME / HERO ================= -->
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <span class="hero-tag">
+              <i class="fas fa-shield-heart"></i>
+              YOUR HEALTH, YOUR CONTROL
+            </span>
+
+            <h1>
+              Your Health Records.
+              <span>One Secure Place.</span>
+            </h1>
+
+            <p>
+              Manage your medical records, prescriptions, appointments and
+              health history with MediVault. Simple healthcare management, all
+              in one place.
+            </p>
+
+            <div class="hero-buttons">
+              <button class="btn btn-primary btn-large" id="heroRegisterBtn">
+                Get Started <i class="fas fa-arrow-right"></i>
+              </button>
+
+              <a href="#features" class="btn btn-light btn-large">
+                Explore Features
+              </a>
+            </div>
+
+            <div class="hero-trust">
+              <div class="trust-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <div>
+                <strong>Privacy Focused</strong>
+                <small>Designed for responsible health management</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="medical-illustration">
+              <div class="medical-circle">
+                <i class="fas fa-heart-pulse"></i>
+              </div>
+
+              <div class="floating-card card-one">
+                <i class="fas fa-file-medical"></i>
+                <div>
+                  <strong>Medical Records</strong>
+                  <small>Organized in one place</small>
+                </div>
+              </div>
+
+              <div class="floating-card card-two">
+                <i class="fas fa-calendar-check"></i>
+                <div>
+                  <strong>Appointments</strong>
+                  <small>Manage your visits</small>
+                </div>
+              </div>
+
+              <div class="floating-card card-three">
+                <i class="fas fa-prescription"></i>
+                <div>
+                  <strong>Prescriptions</strong>
+                  <small>Easy access</small>
+                </div>
+              </div>
+
+              <div class="medical-cross">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FEATURES ================= -->
+
+      <section class="features section-padding" id="features">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-tag">OUR FEATURES</span>
+            <h2>Everything You Need for <span>Better Healthcare</span></h2>
+            <p>
+              Smart tools to organize and manage your healthcare information.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon blue">
+                <i class="fas fa-folder-open"></i>
+              </div>
+              <h3>Medical Records</h3>
+              <p>
+                Upload, view and organize your medical reports and documents.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon green">
+                <i class="fas fa-prescription-bottle-medical"></i>
+              </div>
+              <h3>Prescriptions</h3>
+              <p>Keep your prescription details organized and accessible.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon purple">
+                <i class="fas fa-calendar-check"></i>
+              </div>
+              <h3>Appointments</h3>
+              <p>Book appointments and manage upcoming doctor visits.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon orange">
+                <i class="fas fa-clock-rotate-left"></i>
+              </div>
+              <h3>Medical History</h3>
+              <p>Maintain a timeline of previous medical visits and records.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon teal">
+                <i class="fas fa-user-doctor"></i>
+              </div>
+              <h3>Doctor Portal</h3>
+              <p>Allow authorized doctors to manage patient information.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon pink">
+                <i class="fas fa-shield-halved"></i>
+              </div>
+              <h3>Privacy Focus</h3>
+              <p>
+                Designed with privacy and responsible data management in mind.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+
+      <section class="about section-padding" id="about">
+        <div class="container about-container">
+          <div class="about-visual">
+            <div class="about-main-icon">
+              <i class="fas fa-hospital-user"></i>
+            </div>
+
+            <div class="about-small-card">
+              <i class="fas fa-heart"></i>
+              <span>Healthcare Made Simple</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-tag">ABOUT MEDIVAULT</span>
+
+            <h2>
+              Making Healthcare Information <span>Simple and Accessible</span>
+            </h2>
+
+            <p>
+              MediVault is a personal medical records management system designed
+              to help patients organize their healthcare information in one
+              convenient digital platform.
+            </p>
+
+            <p>
+              From medical reports and prescriptions to appointments and medical
+              history, MediVault provides a simple interface for managing
+              important healthcare information.
+            </p>
+
+            <div class="about-points">
+              <div>
+                <i class="fas fa-circle-check"></i>
+                Easy record management
+              </div>
+              <div>
+                <i class="fas fa-circle-check"></i>
+                Simple appointment tracking
+              </div>
+              <div>
+                <i class="fas fa-circle-check"></i>
+                Patient and doctor portals
+              </div>
+            </div>
+
+            <button class="btn btn-primary" id="aboutRegisterBtn">
+              Join MediVault <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= AUTHENTICATION ================= -->
+
+      <section class="auth-section section-padding" id="authentication">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-tag">GET STARTED</span>
+            <h2>Welcome to <span>MediVault</span></h2>
+            <p>Access your account or create a new one.</p>
+          </div>
+
+          <div class="auth-card">
+            <div class="auth-tabs">
+              <button class="auth-tab active" data-auth="login">Login</button>
+              <button class="auth-tab" data-auth="register">Register</button>
+            </div>
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm" class="auth-form">
+              <h3>Welcome Back!</h3>
+              <p>Login to access your healthcare dashboard.</p>
+
+              <div class="form-group">
+                <label for="loginEmail">Email Address</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-envelope"></i>
+                  <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-lock"></i>
+                  <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                  />
+                  <p class="forgot-password">
+                    <a href="#" id="forgotPasswordLink">Forgot Password?</a>
+                  </p>
+                  <button
+                    type="button"
+                    class="password-toggle"
+                    data-target="loginPassword"
+                    aria-label="Show password"
+                  >
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="loginRole">Login As</label>
+                <select id="loginRole" required>
+                  <option value="patient">Patient</option>
+                  <option value="doctor">Doctor</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Login <i class="fas fa-arrow-right"></i>
+              </button>
+
+              <p class="auth-switch">
+                Don't have an account?
+                <a href="#" id="showRegister">Register here</a>
+              </p>
+            </form>
+
+            <!-- REGISTRATION FORM -->
+
+            <form id="registerForm" class="auth-form hidden">
+              <h3>Create Your Account</h3>
+              <p>Register to start managing your health records.</p>
+
+              <div class="form-group">
+                <label for="registerName">Full Name</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-user"></i>
+                  <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="registerEmail">Email Address</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-envelope"></i>
+                  <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="registerPhone">Phone Number</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-phone"></i>
+                  <input
+                    type="tel"
+                    id="registerPhone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{10}"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-lock"></i>
+                  <input
+                    type="password"
+                    id="registerPassword"
+                    placeholder="Create a password"
+                    minlength="6"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="password-toggle"
+                    data-target="registerPassword"
+                    aria-label="Show password"
+                  >
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="registerRole">Register As</label>
+                <select id="registerRole" required>
+                  <option value="patient">Patient</option>
+                  <option value="doctor">Doctor</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Create Account <i class="fas fa-user-plus"></i>
+              </button>
+
+              <p class="auth-switch">
+                Already registered?
+                <a href="#" id="showLogin">Login here</a>
+              </p>
+            </form>
+
+            <div
+              id="authMessage"
+              class="message"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PATIENT DASHBOARD ================= -->
+
+      <section
+        class="dashboard-section section-padding hidden"
+        id="patientDashboard"
+      >
+        <div class="container">
+          <div class="dashboard-header">
+            <div>
+              <span class="section-tag">PATIENT PORTAL</span>
+              <h2>Patient Dashboard</h2>
+              <p>Welcome back, <strong id="patientWelcome">Patient</strong>!</p>
+            </div>
+
+            <button class="btn btn-outline logoutBtn">
+              <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+          </div>
+
+          <!-- PATIENT PROFILE -->
+
+          <div class="profile-card">
+            <div class="profile-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+
+            <div class="profile-info">
+              <h3 id="patientName">Patient Name</h3>
+              <p id="patientEmail">patient@example.com</p>
+              <span class="status-badge">Patient Account</span>
+            </div>
+          </div>
+
+          <!-- DASHBOARD STATISTICS -->
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <i class="fas fa-file-medical"></i>
+              <div>
+                <h3 id="recordCount">0</h3>
+                <p>Medical Records</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <i class="fas fa-prescription"></i>
+              <div>
+                <h3 id="prescriptionCount">0</h3>
+                <p>Prescriptions</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <i class="fas fa-calendar-check"></i>
+              <div>
+                <h3 id="appointmentCount">0</h3>
+                <p>Appointments</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEDICAL RECORDS -->
+
+          <div class="dashboard-card" id="medicalRecords">
+            <div class="card-heading">
+              <div>
+                <h3><i class="fas fa-folder-open"></i> Medical Records</h3>
+                <p>Upload and manage your medical documents.</p>
+              </div>
+            </div>
+
+            <form id="uploadForm" class="upload-area">
+              <div class="upload-icon">
+                <i class="fas fa-cloud-arrow-up"></i>
+              </div>
+
+              <h4>Upload Medical Report</h4>
+              <p>Select PDF or image files (JPG, PNG).</p>
+
+              <input
+                type="file"
+                id="medicalFile"
+                accept=".pdf,.jpg,.jpeg,.png"
+                required
+              />
+
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-upload"></i> Upload Report
+              </button>
+            </form>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>File Name</th>
+                    <th>Date Added</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="recordsTable">
+                  <tr>
+                    <td colspan="3">No medical records uploaded yet.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PRESCRIPTIONS -->
+
+          <div class="dashboard-card" id="prescriptions">
+            <div class="card-heading">
+              <div>
+                <h3>
+                  <i class="fas fa-prescription-bottle-medical"></i>
+                  Prescription History
+                </h3>
+                <p>View your prescription information.</p>
+              </div>
+            </div>
+
+            <div id="patientPrescriptions" class="prescription-list">
+              <p>No prescriptions available.</p>
+            </div>
+          </div>
+
+          <!-- APPOINTMENTS -->
+
+          <div class="dashboard-card" id="appointments">
+            <div class="card-heading">
+              <div>
+                <h3><i class="fas fa-calendar-days"></i> Appointments</h3>
+                <p>Schedule and manage doctor appointments.</p>
+              </div>
+            </div>
+
+            <form id="appointmentForm" class="appointment-form">
+              <div class="form-group">
+                <label for="appointmentDoctor">Select Doctor</label>
+                <select id="appointmentDoctor" required>
+                  <option value="">Choose a doctor</option>
+                  <option value="Dr. Arun">Dr. Arun - General Physician</option>
+                  <option value="Dr. Priya">Dr. Priya - Cardiologist</option>
+                  <option value="Dr. Kumar">Dr. Kumar - Dermatologist</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="appointmentDate">Appointment Date</label>
+                <input type="date" id="appointmentDate" required />
+              </div>
+
+              <div class="form-group">
+                <label for="appointmentTime">Appointment Time</label>
+                <select id="appointmentTime" required>
+                  <option value="">Select time</option>
+                  <option value="09:00 AM">09:00 AM</option>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="02:00 PM">02:00 PM</option>
+                  <option value="03:00 PM">03:00 PM</option>
+                  <option value="04:00 PM">04:00 PM</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-calendar-plus"></i> Book Appointment
+              </button>
+            </form>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+
+                <tbody id="appointmentsTable">
+                  <tr>
+                    <td colspan="5">No appointments booked yet.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- ACCESS PERMISSIONS -->
+
+          <div class="dashboard-card" id="accessPermissions">
+            <div class="card-heading">
+              <div>
+                <h3>
+                  <i class="fas fa-user-shield"></i>
+                  Access Permissions
+                </h3>
+                <p>Allow doctors to view your medical records.</p>
+              </div>
+            </div>
+
+            <form id="permissionForm">
+              <div class="form-group">
+                <label for="permissionDoctor">Select Doctor</label>
+
+                <select id="permissionDoctor" required>
+                  <option value="">Choose a doctor</option>
+                  <option value="2">Dr. Arun</option>
+                  <option value="3">Dr. Priya</option>
+                  <option value="4">Dr. Kumar</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-check"></i>
+                Grant Access
+              </button>
+            </form>
+
+            <h4>Doctors with Access</h4>
+
+            <div id="grantedDoctors">
+              <p>No doctors have access yet.</p>
+            </div>
+          </div>
+
+          <!-- MEDICAL HISTORY -->
+
+          <div class="dashboard-card" id="medicalHistory">
+            <div class="card-heading">
+              <h3>
+                <i class="fas fa-clock-rotate-left"></i> Medical History
+                Timeline
+              </h3>
+            </div>
+
+            <div id="historyTimeline" class="timeline">
+              <p>No medical history available.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DOCTOR DASHBOARD ================= -->
+
+      <section
+        class="dashboard-section section-padding hidden"
+        id="doctorDashboard"
+      >
+        <div class="container">
+          <div class="dashboard-header">
+            <div>
+              <span class="section-tag">DOCTOR PORTAL</span>
+              <h2>Doctor Dashboard</h2>
+              <p>Welcome, <strong id="doctorWelcome">Doctor</strong>!</p>
+            </div>
+
+            <button class="btn btn-outline logoutBtn">
+              <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-avatar doctor-avatar">
+              <i class="fas fa-user-doctor"></i>
+            </div>
+
+            <div class="profile-info">
+              <h3 id="doctorName">Doctor Name</h3>
+              <p id="doctorEmail">doctor@example.com</p>
+              <span class="status-badge">Doctor Account</span>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <i class="fas fa-users"></i>
+              <div>
+                <h3 id="doctorPatientCount">0</h3>
+                <p>Demo Patients</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <i class="fas fa-calendar-check"></i>
+              <div>
+                <h3 id="doctorAppointmentCount">0</h3>
+                <p>Appointments</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <i class="fas fa-prescription"></i>
+              <div>
+                <h3 id="doctorPrescriptionCount">0</h3>
+                <p>Prescriptions</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- AUTHORIZED PATIENTS -->
+
+          <div class="dashboard-card">
+            <div class="card-heading">
+              <div>
+                <h3><i class="fas fa-users"></i> Patient Records</h3>
+                <p>Demo patient information for the project.</p>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Patient Name</th>
+                    <th>Email</th>
+                    <th>Access Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="doctorPatientsTable"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- DOCTOR APPOINTMENTS -->
+
+          <div class="dashboard-card">
+            <div class="card-heading">
+              <h3>
+                <i class="fas fa-calendar-check"></i> Appointment Management
+              </h3>
+            </div>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Patient</th>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+
+                <tbody id="doctorAppointmentsTable">
+                  <tr>
+                    <td colspan="6">No appointments available.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PRESCRIPTION MANAGEMENT -->
+
+          <div class="dashboard-card">
+            <div class="card-heading">
+              <h3>
+                <i class="fas fa-file-prescription"></i> Prescription Management
+              </h3>
+              <p>Create a demo prescription for a patient.</p>
+            </div>
+
+            <form id="prescriptionForm" class="appointment-form">
+              <div class="form-group">
+                <label for="prescriptionPatient">Select Patient</label>
+                <select id="prescriptionPatient" required>
+                  <option value="">Choose patient</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="medicineName">Medicine Name</label>
+                <input
+                  type="text"
+                  id="medicineName"
+                  placeholder="Enter medicine name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="medicineInstructions">Instructions</label>
+                <textarea
+                  id="medicineInstructions"
+                  placeholder="Enter prescription instructions"
+                  rows="3"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-plus"></i> Add Prescription
+              </button>
+            </form>
+
+            <div id="doctorPrescriptions" class="prescription-list">
+              <p>No prescriptions created yet.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+
+      <section class="contact section-padding" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-tag">CONTACT US</span>
+            <h2>We're Here to <span>Help You</span></h2>
+            <p>Have questions about MediVault? Send us a message.</p>
+          </div>
+
+          <div class="contact-container">
+            <div class="contact-info">
+              <h3>Get in Touch</h3>
+
+              <p>
+                We would love to hear your feedback and suggestions about our
+                healthcare management platform.
+              </p>
+
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>support@medivault.demo</span>
+              </div>
+
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 98765 43210 (Demo)</span>
+              </div>
+
+              <div class="contact-item">
+                <i class="fas fa-location-dot"></i>
+                <span>Chennai, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Your Email</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea
+                  id="contactMessage"
+                  rows="5"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Message <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-icon">
+              <i class="fas fa-heart-pulse"></i>
+            </span>
+            <span>Medi<span class="logo-highlight">Vault</span></span>
+          </a>
+
+          <p>Your health information, organized in one convenient place.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Account</h4>
+          <a href="#authentication">Patient Login</a>
+          <a href="#authentication">Doctor Login</a>
+          <a href="#authentication">Register</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 MediVault. College Project Demonstration. All rights
+          reserved.
+        </p>
+        <p>Designed for better healthcare management.</p>
+      </div>
+    </footer>
+
+    <!-- ================= NOTIFICATION ================= -->
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- ================= EXTERNAL JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
